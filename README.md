@@ -81,7 +81,7 @@ Two human decision gates keep you in control (approve the beat map; pick the sty
 | Narration | `xai/tts-v1` |
 | Narration in a real person's voice | `bytedance/seed-audio-1.0` (voice cloning) |
 | Music | `minimax/music-2.6` |
-| Cut out an element (advanced path) | `youchuan/v8.1/remove-background` |
+| Cut out an element (advanced path) | `bria/rmbg-2.0/remove-background` |
 
 Model IDs drift — the skill fetches the live list from `GET https://api.atlascloud.ai/api/v1/models` before running.
 

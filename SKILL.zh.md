@@ -235,7 +235,7 @@ B-roll 的两倍。已知问题:世界视频可能漂移(见 reference),漂了�
 |---|---|---|
 | 关键帧 / 拼贴海报 | `google/nano-banana-2/text-to-image` | 默认;中英文字都好;`image_resolution` 1k/2k/4k |
 | 关键帧(备选)| `openai/gpt-image-2/text-to-image` | 设 `image_model` 即用;size+quality 按 aspect+分辨率自动映射 |
-| 抠单个零件 | `youchuan/v8.1/remove-background` | 仅高阶路线 |
+| 抠单个零件 | `bria/rmbg-2.0/remove-background` | 仅高阶路线 |
 | 动效(非真人) | `google/gemini-omni-flash/image-to-video` | 文字稳、分层运动 |
 | 动效(**真人 / 品牌**) | `kwaivgi/kling-video-o3-pro/image-to-video` | Omni 和 Seedance 拦名人 |
 | 旁白 | `xai/tts-v1` | 干净、多语言、`voice_id` |

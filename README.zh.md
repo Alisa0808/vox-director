@@ -81,7 +81,7 @@ https://github.com/user-attachments/assets/ed08d230-7bcb-4b48-a17d-23c079208f9f
 | 旁白 | `xai/tts-v1` |
 | 用真人本人的声音念旁白 | `bytedance/seed-audio-1.0`(声音克隆) |
 | 配乐 | `minimax/music-2.6` |
-| 抠素材(高级路径) | `youchuan/v8.1/remove-background` |
+| 抠素材(高级路径) | `bria/rmbg-2.0/remove-background` |
 
 模型 ID 会变——技能运行前会先从 `GET https://api.atlascloud.ai/api/v1/models` 拉取最新列表。
 

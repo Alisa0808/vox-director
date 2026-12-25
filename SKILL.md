@@ -295,7 +295,7 @@ Model IDs change — fetch the live list first: `GET https://api.atlascloud.ai/a
 |---|---|---|
 | Keyframe / collage poster | `google/nano-banana-2/text-to-image` | default; renders CN+EN text well; `image_resolution` 1k/2k/4k |
 | Keyframe (alternative) | `openai/gpt-image-2/text-to-image` | set via `image_model`; size+quality auto-mapped from aspect+resolution |
-| Cut out an element | `youchuan/v8.1/remove-background` | advanced path only |
+| Cut out an element | `bria/rmbg-2.0/remove-background` | advanced path only |
 | Animate (non-real content) | `google/gemini-omni-flash/image-to-video` | keeps text stable, layered motion |
 | Animate (**real people / brands**) | `kwaivgi/kling-video-o3-pro/image-to-video` | Omni & Seedance BLOCK celebrities |
 | Narration | `xai/tts-v1` | clean, multilingual, `voice_id` |

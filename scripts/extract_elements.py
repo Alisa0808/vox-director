@@ -6,7 +6,7 @@ Extract independent collage elements from a static card (the core of the
 Reads <project>/elements_spec.json:
   {"card": "<png>", "elements": [{"name","bbox":[x0,y0,x1,y1],"mode":"cutout|crop"}]}
  - crop : rectangle crop kept as-is (newspaper strips / text blocks)
- - cutout: crop -> youchuan remove-background -> transparent PNG (figures/trophies/stickers)
+ - cutout: crop -> bria rmbg-2.0 remove-background -> transparent PNG (figures/trophies/stickers)
 
 Saves elements/<name>.png (RGBA). Usage: python3 extract_elements.py <project_dir>
 """
@@ -18,12 +18,12 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from provider import get_provider, run_jobs
 
-RMBG = "youchuan/v8.1/remove-background"
+RMBG = "bria/rmbg-2.0/remove-background"
 
 
 def apply_erase(elem, bbox, erase):
     """Erase (feathered) sub-regions from a cut element, given in CARD coords.
-    Used to remove an object that youchuan pulled in with the subject
+    Used to remove an object that the cutout pulled in with the subject
     (e.g. a trophy embedded in the player cutout)."""
     import numpy as np
     ox, oy = bbox[0], bbox[1]

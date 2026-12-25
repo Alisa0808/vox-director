@@ -21,7 +21,7 @@ Reads `<project>/elements_spec.json`:
  ]}
 ```
 - `crop` — rectangle kept as-is (newspaper strips, text blocks). Faster, cleaner.
-- `cutout` — crop → `youchuan/v8.1/remove-background` → transparent PNG (figures, trophies,
+- `cutout` — crop → `bria/rmbg-2.0/remove-background` → transparent PNG (figures, trophies,
   stickers).
 - `erase` — optional feathered regions to delete after cutout, in CARD coords. Needed when
   the cutout drags in a neighbor (e.g. the player cutout also grabbed the trophy → erase the
